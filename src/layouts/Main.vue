@@ -1,5 +1,6 @@
 <template>
   <v-layout>
+    <status-message />
     <alerts />
     <template v-if="mobile">
       <left-drawer />
@@ -23,6 +24,7 @@ import { useDisplay } from "vuetify";
 import LeftMenu from "../components/navigation/LeftMenu.vue";
 import RightMenu from "../components/navigation/RightMenu.vue";
 import Alerts from "../components/notifications/Alerts.vue";
+import StatusMessage from "../components/notifications/StatusMessage.vue";
 
 const { mobile } = useDisplay();
 const appStore = useAppStore();
