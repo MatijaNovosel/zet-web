@@ -37,8 +37,10 @@ onMounted(async () => {
 .alerts {
   position: fixed;
   top: 15px;
-  transform: translateX(calc(50vw - 50%));
-  margin: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 20px);
   text-align: center;
   z-index: 1000000001;
 }
