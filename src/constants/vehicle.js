@@ -1,5 +1,5 @@
 export const tramLines = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17];
-export const nightTramLines = [31, 32, 33, 34];
+export const nightTramLines = [31, 32, 33, 34, 35];
 export const nightBusLines = [302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313];
 export const busLines = [
     101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119,
@@ -32,6 +32,7 @@ export const routeColors = {
     32: "#ffbc00",
     33: "#85ff00",
     34: "#00ff37",
+    35: "#00ffc8",
     101: "#e91e63",
     102: "#e91e63",
     103: "#9c27b0",

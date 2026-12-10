@@ -1,6 +1,6 @@
 export const tramLines = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 17];
 
-export const nightTramLines = [31, 32, 33, 34];
+export const nightTramLines = [31, 32, 33, 34, 35];
 
 export const nightBusLines = [302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313];
 
@@ -37,6 +37,7 @@ export const routeColors: Record<number, string> = {
   32: "#ffbc00",
   33: "#85ff00",
   34: "#00ff37",
+  35: "#00ffc8",
   101: "#e91e63",
   102: "#e91e63",
   103: "#9c27b0",
